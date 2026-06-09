@@ -1,0 +1,64 @@
+# ── Secrets & environment ────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+.streamlit/secrets.toml
+*.key
+*.pem
+
+# ── Python ───────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ── Virtual environments ─────────────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+
+# ── Generated documentation (kept local, not on GitHub) ──────────────────
+docs/
+
+# ── Datasets (too large for GitHub) ──────────────────────────────────────
+dataset/
+
+# ── Test videos (local only) ─────────────────────────────────────────────
+video_tests/
+
+# ── Logs ─────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Model weights (auto-downloaded by Ultralytics on first run) ──────────
+*.pt
+*.onnx
+*.engine
+
+# ── Docker ───────────────────────────────────────────────────────────────
+*.pid
+
+# ── OS ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Jupyter ──────────────────────────────────────────────────────────────
+.ipynb_checkpoints/

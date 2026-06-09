@@ -1,0 +1,49 @@
+# Keep the build context small and free of secrets.
+.git
+.gitignore
+.github
+.vscode
+.idea
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.coverage
+htmlcov
+
+# Virtual envs and caches
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# Logs and runtime artefacts
+*.log
+logs/
+
+# Large data not needed at runtime (re-download in container if you really need it)
+dataset/
+fiftyone/
+video_tests/
+
+# Pre-downloaded model weights — Ultralytics will fetch on first call
+*.pt
+*.onnx
+*.engine
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
+*.swp
